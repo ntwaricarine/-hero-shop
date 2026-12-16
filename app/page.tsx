@@ -8,7 +8,15 @@ const products = [
  {id:5,name:"Relaxed Fit T-Shirt",type:"Clothing",price:18000,image:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=85",tag:"EVERYDAY"},
  {id:6,name:"Street Kicks",type:"Shoes",price:47500,image:"https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=800&q=85",tag:"TRENDING"},
  {id:7,name:"Modern Denim Jeans",type:"Clothing",price:35000,image:"https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=85",tag:"JUST IN"},
- {id:8,name:"Leather Shoes",type:"Shoes",price:52000,image:"https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=85",tag:"PREMIUM"}
+ {id:8,name:"Leather Shoes",type:"Shoes",price:52000,image:"https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=85",tag:"PREMIUM"},
+ {id:9,name:"Everyday White Shirt",type:"Clothing",price:22000,image:"https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=85",tag:"NEW"},
+ {id:10,name:"Classic Denim Jacket",type:"Clothing",price:49000,image:"https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=800&q=85",tag:"POPULAR"},
+ {id:11,name:"Casual Black T-Shirt",type:"Clothing",price:19000,image:"https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=800&q=85",tag:"EVERYDAY"},
+ {id:12,name:"Smart Casual Trainers",type:"Shoes",price:44500,image:"https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=800&q=85",tag:"TRENDING"},
+ {id:13,name:"Weekend Hoodie",type:"Clothing",price:32000,image:"https://images.unsplash.com/photo-1578681994506-b8f463449011?auto=format&fit=crop&w=800&q=85",tag:"COMFORT"},
+ {id:14,name:"Sport Sneakers",type:"Shoes",price:48000,image:"https://images.unsplash.com/photo-1461886573748-f3d7be1edba5?auto=format&fit=crop&w=800&q=85",tag:"ACTIVE"},
+ {id:15,name:"Relaxed Casual Trousers",type:"Clothing",price:38000,image:"https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=85",tag:"JUST IN"},
+ {id:16,name:"Minimal Leather Trainers",type:"Shoes",price:55000,image:"https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=800&q=85",tag:"PREMIUM"}
 ];
 const money=(n:number)=>"RWF "+n.toLocaleString("en-US");
 export default function Home(){
