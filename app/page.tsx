@@ -8,7 +8,7 @@ const products = [
  {id:5,name:"Relaxed Fit T-Shirt",type:"Clothing",price:18000,image:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=85",tag:"EVERYDAY"},
  {id:6,name:"Street Kicks",type:"Shoes",price:47500,image:"https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=800&q=85",tag:"TRENDING"},
  {id:7,name:"Modern Denim Jeans",type:"Clothing",price:35000,image:"https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=85",tag:"JUST IN"},
- {id:8,name:"Leather Shoes",type:"Shoes",price:52000,image:"https://images.unsplash.com/photo-153 รองเท?auto=format&fit=crop&w=800&q=85",tag:"PREMIUM"}
+ {id:8,name:"Leather Shoes",type:"Shoes",price:52000,image:"https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=85",tag:"PREMIUM"}
 ];
 const money=(n:number)=>"RWF "+n.toLocaleString("en-US");
 export default function Home(){
